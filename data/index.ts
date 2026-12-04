@@ -120,6 +120,9 @@ export const VERACODE_LINE =
   "Veracode's July 2026 test found a known vulnerability in about 44% of AI code-generation tasks.";
 
 // Single risk-reversal guarantee, reused verbatim at every money CTA.
+// How long the security guarantee runs after a PR's handoff (EN + RO, every surface).
+export const SECURITY_GUARANTEE_DAYS = 90;
+
 export const GUARANTEE =
   "If the first reviewed PR isn't merge-ready to your standard, you don't pay for it.";
 
@@ -204,7 +207,7 @@ export const faqs: { question: string; answer: string }[] = [
     question:
       "Unsupervised agents ship vulnerabilities. How do you handle security?",
     answer:
-      `Correct, they do. ${VERACODE_LINE} Security is the first pass of every review: injection, auth, secrets, access control. On my own 30-PR run, a repo with no test suite, the review caught 3 shell-injection paths from request input before merge. The guarantee is in writing: an in-scope vulnerability found in a PR I marked reviewed gets fixed free.`,
+      `Correct, they do. ${VERACODE_LINE} Security is the first pass of every review: injection, auth, secrets, access control. On my own 30-PR run, a repo with no test suite, the review caught 3 shell-injection paths from request input before merge. The guarantee is in writing: if, within ${SECURITY_GUARANTEE_DAYS} days of handoff, an in-scope vulnerability turns up in a PR I marked reviewed, I fix it free.`,
   },
   {
     question: "Who owns the code? Will you sign an NDA?",
