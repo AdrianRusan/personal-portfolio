@@ -4,6 +4,7 @@ import {
   HARNESS_PROOF,
   LEGAL_ENTITY,
   LEDGER_PROOF,
+  LINKEDIN_URL,
   NOW_BOARD,
   callSteps,
   legalEntityLine,
@@ -40,7 +41,7 @@ export interface ProsePage {
 
 const firstSentence = (s: string) => s.slice(0, s.indexOf(".") + 1);
 const mailto = `[${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL})`;
-const SOCIAL = `[LinkedIn](https://www.linkedin.com/in/adrian-rusan/) · [GitHub](https://github.com/AdrianRusan) · [X](https://x.com/adrian_rusan)`;
+const SOCIAL = `[LinkedIn](${LINKEDIN_URL}) · [GitHub](https://github.com/AdrianRusan) · [X](https://x.com/adrian_rusan)`;
 // D12 (Adi, 2026-10-12): the city on every page, EN and RO.
 const CITY = "Timișoara";
 

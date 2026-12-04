@@ -3,7 +3,7 @@ import path from "node:path";
 import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedin, FaXTwitter, FaYoutube } from "react-icons/fa6";
-import { FINTECH_EMPLOYER, HARNESS_PROOF, YOUTUBE_URL } from "@/data";
+import { FINTECH_EMPLOYER, HARNESS_PROOF, LINKEDIN_URL, YOUTUBE_URL } from "@/data";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "./ui/SectionHeading";
 
@@ -58,7 +58,7 @@ export type BioCopy = typeof en;
 type SocialLabel = "onGithub" | "onLinkedin" | "onX" | "onYoutube";
 const social: { href: string; label: SocialLabel; Icon: typeof FaGithub }[] = [
   { href: "https://github.com/AdrianRusan", label: "onGithub", Icon: FaGithub },
-  { href: "https://www.linkedin.com/in/adrian-rusan", label: "onLinkedin", Icon: FaLinkedin },
+  { href: LINKEDIN_URL, label: "onLinkedin", Icon: FaLinkedin },
   { href: "https://x.com/adrian_rusan", label: "onX", Icon: FaXTwitter },
   ...(YOUTUBE_URL
     ? [{ href: YOUTUBE_URL, label: "onYoutube" as const, Icon: FaYoutube }]
