@@ -1,5 +1,5 @@
 import { offerById } from "@/data/ladder";
-import { BOOKING_URL, FINTECH_EMPLOYER } from "@/data";
+import { BOOKING_URL, FINTECH_EMPLOYER, SECURITY_GUARANTEE_DAYS } from "@/data";
 import { withTierPrefill } from "@/lib/booking";
 import type { DeliverySprintCopy } from "@/components/services/DeliverySprint";
 import type { EntryOfferCopy } from "@/components/services/EntryOffer";
@@ -192,7 +192,7 @@ export const roDeliverySprint: DeliverySprintCopy = {
   guarantees: [
     {
       title: "Securitate",
-      body: "Fiecare PR trece printr-un review de securitate documentat înainte să-l vezi. Dacă mai târziu apare o vulnerabilitate din aria review-ului într-un PR marcat de mine ca revizuit, o repar gratuit și refac review-ul pe lotul din jurul ei.",
+      body: `Fiecare PR trece printr-un review de securitate documentat înainte să-l vezi. Dacă într-un PR marcat de mine ca revizuit apare o vulnerabilitate din aria review-ului în cel mult ${SECURITY_GUARANTEE_DAYS} de zile de la predare, o repar gratuit și refac review-ul pe lotul din jurul ei.`,
     },
     {
       title: "Primul PR",
@@ -260,7 +260,7 @@ export const roRetainer: RetainerCopy = {
     },
   ],
   securityNote:
-    "Fiecare PR din retainer are și garanția de securitate de la sprint.",
+    `Fiecare PR din retainer are și garanția de securitate de la sprint, timp de ${SECURITY_GUARANTEE_DAYS} de zile de la predarea lui.`,
   termsHeading: "Condiții",
   terms: [
     "Volumul lunar are o limită. Ce depășește se mută în luna următoare sau într-un sprint suplimentar.",
@@ -373,7 +373,7 @@ export const roServicesFaq: ServicesFaqCopy = {
       question:
         "Agenții nesupravegheați livrează vulnerabilități. Cum tratezi securitatea?",
       answer:
-        `Așa e, livrează. ${RO_VERACODE_LINE} Securitatea e prima trecere din fiecare review: injection, autentificare, secrete, controlul accesului. Pe propria mea rulare de 30 de PR-uri, un repo fără teste, review-ul a prins 3 căi de shell injection din input-ul cererii înainte de merge. Garanția e în scris: o vulnerabilitate din aria review-ului, găsită într-un PR marcat de mine ca revizuit, se repară gratuit.`,
+        `Așa e, livrează. ${RO_VERACODE_LINE} Securitatea e prima trecere din fiecare review: injection, autentificare, secrete, controlul accesului. Pe propria mea rulare de 30 de PR-uri, un repo fără teste, review-ul a prins 3 căi de shell injection din input-ul cererii înainte de merge. Garanția e în scris: o vulnerabilitate din aria review-ului, găsită în cel mult ${SECURITY_GUARANTEE_DAYS} de zile de la predare într-un PR marcat de mine ca revizuit, se repară gratuit.`,
     },
     {
       question: "Al cui e codul? Semnezi un NDA?",

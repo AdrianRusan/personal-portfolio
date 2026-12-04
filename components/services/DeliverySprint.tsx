@@ -1,4 +1,4 @@
-import { BOOKING_URL, SAMPLE_REPORT_URL } from "@/data";
+import { BOOKING_URL, SAMPLE_REPORT_URL, SECURITY_GUARANTEE_DAYS } from "@/data";
 import { sprintDurations, sprintSizes } from "@/data/ladder";
 import { withTierPrefill } from "@/lib/booking";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -102,7 +102,7 @@ const en = {
   guarantees: [
     {
       title: "Security",
-      body: "Every PR gets a documented security review before you see it. If an in-scope vulnerability later turns up in a PR I marked reviewed, I fix it free and re-review the batch around it.",
+      body: `Every PR gets a documented security review before you see it. If, within ${SECURITY_GUARANTEE_DAYS} days of handoff, an in-scope vulnerability turns up in a PR I marked reviewed, I fix it free and re-review the batch around it.`,
     },
     {
       title: "First PR",

@@ -2,6 +2,7 @@ import { BookingLink } from "@/components/BookingLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ctaSecondary } from "@/components/ui/button";
 import { Fold } from "./Fold";
+import { SECURITY_GUARANTEE_DAYS } from "@/data";
 
 const en = {
   heading: "Retainer",
@@ -31,7 +32,7 @@ const en = {
   ],
   // C32: the full security guarantee is printed once, in the sprint section.
   securityNote:
-    "Every retainer PR also carries the sprint's security guarantee.",
+    `Every retainer PR also carries the sprint's security guarantee, for ${SECURITY_GUARANTEE_DAYS} days from that PR's handoff.`,
   termsHeading: "Terms",
   terms: [
     "Monthly volume has a cap. Overflow moves to next month or a top-up sprint.",
