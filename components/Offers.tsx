@@ -38,9 +38,10 @@ const Offers = ({ copy = en }: { copy?: OffersCopy }) => {
   };
 
   return (
-    <section id="offers" className="section border-t border-ink/15">
+    <section id="offers" aria-labelledby="offers-heading" className="section border-t border-ink/15">
       <div className="container-wide">
         <SectionHeading
+          id="offers-heading"
           lead={
             <>
               {copy.intro}

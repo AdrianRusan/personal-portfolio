@@ -20,6 +20,9 @@ export const HOME_DESCRIPTION =
 // ponytail: Gmail until contact@adrian-rusan.com has MX records (#145); switch back here.
 export const CONTACT_EMAIL = "rusan.adrian.ionut@gmail.com";
 
+// One LinkedIn URL for links and JSON-LD sameAs, in LinkedIn's own canonical form.
+export const LINKEDIN_URL = "https://www.linkedin.com/in/adrian-rusan/";
+
 // #149: the provider identity Law 365/2002 art. 5 asks for, copied from the
 // PFA's registration certificate. No phone (decision 5). Feeds the footer,
 // /contact (EN + RO) and the Organization JSON-LD.
@@ -411,7 +414,7 @@ export const socialMedia = [
   {
     id: 3,
     img: "https://23x7w9tiht.ufs.sh/f/5d83e728-2f46-4c99-b364-c7fc0ecefe77-1z75m.svg",
-    url: "https://linkedin.com/in/adrian-rusan",
+    url: LINKEDIN_URL,
     alt: "Adrian Rusan LinkedIn Profile",
   },
 ];

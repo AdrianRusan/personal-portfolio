@@ -3,6 +3,7 @@ import {
   CONTACT_EMAIL,
   FINTECH_EMPLOYER,
   LEGAL_ENTITY,
+  LINKEDIN_URL,
   YOUTUBE_URL,
 } from "@/data";
 
@@ -70,7 +71,7 @@ export const personJsonLd = {
   },
   sameAs: [
     "https://github.com/AdrianRusan",
-    "https://www.linkedin.com/in/adrian-rusan/",
+    LINKEDIN_URL,
     "https://x.com/adrian_rusan",
     ...(YOUTUBE_URL ? [YOUTUBE_URL] : []),
   ],

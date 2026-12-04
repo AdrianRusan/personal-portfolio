@@ -46,7 +46,8 @@ export function pageJsonLd({
   return {
     "@context": "https://schema.org",
     "@type": type,
-    "@id": `${url}#webpage`,
+    // Home is "/#webpage", like the site-wide "/#website" and "/#person".
+    "@id": `${path === "/" ? `${SITE_URL}/` : url}#webpage`,
     url,
     name,
     ...(description ? { description } : {}),

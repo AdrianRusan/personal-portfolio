@@ -33,13 +33,16 @@ export function PageShell({
   return (
     <div className="relative overflow-x-clip">
       <FloatingNav navItems={navItems} />
-      <main id="main">{children}</main>
-      <ClosingCta
-        hideCta={hideFooterCta}
-        hideEmailCapture={hideEmailCapture}
-        source={closingSource}
-        {...(ro ? { copy: roClosingCta } : {})}
-      />
+      {/* The closing ask is page content, so it sits inside <main> too. */}
+      <main id="main">
+        {children}
+        <ClosingCta
+          hideCta={hideFooterCta}
+          hideEmailCapture={hideEmailCapture}
+          source={closingSource}
+          {...(ro ? { copy: roClosingCta } : {})}
+        />
+      </main>
       <Footer {...(ro ? { copy: roFooter } : {})} />
     </div>
   );

@@ -15,9 +15,10 @@ export type ShipVerifyCopy = typeof en;
 
 const ShipVerify = ({ copy = en }: { copy?: ShipVerifyCopy }) => {
   return (
-    <section id="ship-verify" className="section border-t border-ink/15">
+    <section id="ship-verify" aria-labelledby="ship-verify-heading" className="section border-t border-ink/15">
       <div className="container-wide">
         <SectionHeading
+          id="ship-verify-heading"
           lead={
             <>
               {copy.body}{" "}

@@ -77,10 +77,11 @@ export const ServicesFaq = ({
   return (
     <section
       id="faq"
+      aria-labelledby="faq-heading"
       className="section border-t border-ink/15"
     >
       <div className="container-wide grid gap-8 lg:grid-cols-[4fr_7fr] lg:gap-16">
-        <SectionHeading>{copy.heading}</SectionHeading>
+        <SectionHeading id="faq-heading">{copy.heading}</SectionHeading>
         <div className="border-b border-ink/15">
           {copy.items.map((item) => (
             <details

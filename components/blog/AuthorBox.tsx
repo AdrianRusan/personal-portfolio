@@ -3,6 +3,7 @@ import path from "path";
 import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
+import { LINKEDIN_URL } from "@/data";
 
 // Real photo once Adi adds public/adrian.jpg; initials until then (checked at
 // build time, so no broken image ever ships).
@@ -51,7 +52,7 @@ export default function AuthorBox() {
             <FaGithub size={18} />
           </Link>
           <Link
-            href="https://www.linkedin.com/in/adrian-rusan"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Adrian Rusan on LinkedIn"
