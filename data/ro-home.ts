@@ -71,7 +71,7 @@ export const roHero: HeroCopy = {
 const roReviewLog: Record<string, string> = {
   "#112": "mar. 2026 · panoul meu · Un ID de job din URL ajungea într-o comandă shell. Reparat înainte de merge.",
   "#111": "mar. 2026 · panoul meu · O căutare din cerere ajungea într-o comandă shell. Reparat înainte de merge.",
-  "#119": "mar. 2026 · panoul meu · O cale de fișier construită dintr-un parametru de rută, fără limitare. Reparat înainte de merge.",
+  "#121": "mar. 2026 · panoul meu · O căutare în memorie, venită din cerere, ajungea într-o comandă shell. Reparat înainte de merge.",
   "#109": "mar. 2026 · panoul meu · Valori din baza de date într-un string de shell. L-am ratat; re-auditul din octombrie l-a găsit, plus încă 4.",
   "#39": "oct. 2026 · acest site · Verificarea de placeholder-e din studiile de caz rula doar în teste. Am mutat-o în build.",
 };
@@ -92,7 +92,7 @@ const roSteps: Record<string, { label: string; heading: string; body: string }> 
   VERIFY: {
     label: "Verificare",
     heading: "Verific eu fiecare PR",
-    body: "Fiecare PR scris de un agent trece printr-un review adversarial, linie cu linie, înainte să ajungă la tine. Întâi securitatea: injection, autentificare, secrete și controlul accesului. Apoi corectitudinea și scope-ul. Pornesc de la ideea că agentul a greșit până când codul arată contrariul.",
+    body: "Fiecare PR scris de un agent trece printr-un review adversarial, linie cu linie, înainte să ajungă la tine. Întâi securitatea: injection, autentificare, secrete și controlul accesului. Apoi corectitudinea și scope-ul. Pornesc de la ideea că agentul a greșit până când codul arată contrariul. În rularea mea cu 30 de PR-uri, review-ul meu a ratat 5 buguri de securitate; în octombrie, panelul meu de trei revieweri AI, rulat pe aceleași commit-uri fără să știe ce caută, le-a semnalat pe toate 5.",
   },
 };
 
