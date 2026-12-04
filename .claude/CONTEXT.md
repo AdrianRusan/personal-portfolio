@@ -1,9 +1,10 @@
 # CONTEXT — Personal Portfolio
 
 Living context. Update after each session. Keep under 200 lines.
-State as of 2026-11-25 (main at 401719a).
+State as of 2026-12-04 (main at 6c6324f).
 
 ## Recent Changes
+- [2026-12-04] An outside AI review of the live homepage, checked by Bill, Bruce and SuperBoris. Fixed: the review log now shows the 3 request-input shell paths (#112, #111, #121; #119 is a path traversal and stays in the case study) and the Verify step names the 5 misses and the October panel test (#194); one viewport, closing CTA inside `<main>`, labelled `#ship-verify`/`#offers`/`#faq`, one `LINKEDIN_URL`, home `@id` `/#webpage` (#195); security guarantee limited to 90 days of handoff (#196). False in the review: "future" 2026 dates, `.prose` dark contrast (blog uses `blog-prose`), nav "Book a call" without tracking.
 - [2026-11-25] SuperBoris round 2: CHANGES REQUESTED, 1 MAJOR left of 3 (`docs/audit/2026-11-25-runda-2-personal-portfolio.md`): length caps on the two public forms, issue #160, fix in PR #188. CI gate and honest verify scripts are closed.
 - [2026-11-24] Status review (Bruce + SuperBoris). Adi widened the job: not only review and delivery for dev teams, also automating parts of a business and teaching company staff to use AI tools. Bruce qualification: NEED-DATA; the evidence, the next test and its success line are in the private sheet (this repo is public): `~/Code/personal/goals/2026-11-24-portfolio-calificare.md`.
 - [2026-11-24] SuperBoris repo audit: CHANGES REQUESTED, 3 MAJOR, 0 CRITICAL (`docs/audit/2026-11-24-repo-intreg-personal-portfolio.md`, #159). MAJOR 1 handled in Vercel Firewall (below); #161 (CI gate) and #162 (verify scripts that always pass) are merged; #160 (form-route length caps, logged confirmation failure) is in PR #188. Quick MINOR fixes in #163.
@@ -45,6 +46,9 @@ State as of 2026-11-25 (main at 401719a).
 - **Bono**: named as a client of the PFA (`FINTECH_EMPLOYER`), title Founding Engineer (contract, Sep 2024 – present), LinkedIn-level detail only. No product details, numbers or client names from that work. The receipt project never appears on the site (test-enforced).
 - **Names**: no client names beyond what the site already shows. Never name the agent-built SaaS client or its people anywhere, docs included (this repo is public; the banned-name list lives in the private brief `~/Code/personal/goals/2026-10-10-1-portfolio-polish-sell.md`, R1). No compensation or equity details anywhere.
 - **Booking is Cal.com, free plan, 3 events** (#151): Scoping Call (`BOOKING_URL`, `scoping-call`, free, 30 min), Architecture Session (`STRATEGY_CALL_BOOKING_URL`, `architecture-session`, €200) and the hidden Sesiune de arhitectură (`RO_STRATEGY_CALL_BOOKING_URL`, `sesiune-arhitectura`, 110 EUR); Stripe takes the paid ones at booking. Prefill is `?topic=` on the Scoping Call only; the analytics event stays `calendly_click`. `isBookingUrl` (`lib/booking.ts`) must match `cal.com`, or prefill and UTMs stop silently. Calendly is deactivated by Adi after deploy; until then its free plan allows one active event, so never create or activate one. Workshops stay `mailto:` (CAEN 8559 pending).
+- **Security guarantee**: 90 days from a PR's handoff, from `SECURITY_GUARANTEE_DAYS` (`data/index.ts`), EN + RO, test `__tests__/guarantee-window.test.ts`. No public /terms page: there is no lawyer, so legal clauses (advance, liability cap, retainer exit) go in each client contract. #156 closed unmerged on 2026-12-04.
+- **Homepage audience**: the CTO of a tech company shipping with agents, until the D107 review on 2026-12-22. Reasons: every proof on the site is for that buyer, the PFA can only invoice software (CAEN 6210; training needs 8559), and non-tech demand has no signal yet. Test non-tech buyers through direct conversations, not the site.
+- **Verify step claim**: the AI panel (and the sink grep) is not a required step on client PRs today. The site may say the October test caught 5 of 5 misses; it may not say the panel runs on every PR until it does.
 - **Testimonials**: four current quotes in `data/index.ts` `testimonials` (shown on `/`, `/services` and RO twins), plus `earlierTestimonial` (Tim Claes, 2022) on `/about` and `/ro/despre` only, marked `lang="en"` on RO.
 - **Weekly posts via date-gated ISR**: one post a week, each hidden until 00:00 UTC on its frontmatter date. Blog, home, feed, sitemap and `llms.txt` use `revalidate = 3600`, so a post appears within an hour of its date with no deploy.
 - **RO parity**: `/ro` mirrors `/` in layout and sections, only translated. RO copy lives in `data/ro*.ts`.
@@ -72,7 +76,7 @@ State as of 2026-11-25 (main at 401719a).
 - `verify:tests` (inside `verify:all`) runs the whole ladder and exits 1 on any failed or skipped step (#162); local e2e needs `npx playwright install chromium`.
 
 ## Open Items (Adi)
-- Enable Vercel Web Analytics (read Limits & Pricing first).
+- Enable Vercel Web Analytics. The team looks like Pro (PR #24: "Vercel Pro supports custom events"), where events cost $0.03 per 1,000; on Hobby, 50,000 a month are free and collection pauses above that.
 - Sentry project setting "Prevent storing of IP addresses": the privacy page promises IPs aren't kept; unchecked (no access).
 - Confirm the PFA seat address with the apartment number should stay in the footer of every page (#149 decision; flagged by the audit).
 - CAEN 8559 (and possibly 6220 / 7020) for the training and automation offers: ONRC Anexa 2b, together with the CAEN Rev.3 update (deadline 2027-04-01).
