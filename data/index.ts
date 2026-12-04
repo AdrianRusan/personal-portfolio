@@ -139,8 +139,8 @@ export const reviewLog = [
     label: "Mar 2026 · own dashboard · A search query from the request went into a shell command. Fixed before merge.",
   },
   {
-    figure: "#119",
-    label: "Mar 2026 · own dashboard · A notes path built from a route param, with no containment. Fixed before merge.",
+    figure: "#121",
+    label: "Mar 2026 · own dashboard · A memory-search query from the request went into a shell command. Fixed before merge.",
   },
   {
     figure: "#109",
@@ -164,7 +164,7 @@ export const shipVerify = [
     tag: "VERIFY",
     label: "Verify",
     heading: "I review every PR",
-    body: "Every agent PR gets a line-by-line adversarial review before it reaches you. Security comes first: injection, auth, secrets and access control. Then correctness and scope. I assume the agent got it wrong until the code shows otherwise.",
+    body: "Every agent PR gets a line-by-line adversarial review before it reaches you. Security comes first: injection, auth, secrets and access control. Then correctness and scope. I assume the agent got it wrong until the code shows otherwise. On my 30-PR run my review missed 5 security bugs; in October my three-agent AI review panel, run blind on those commits, flagged all 5.",
   },
 ];
 
